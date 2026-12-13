@@ -1,0 +1,16 @@
+UPLOAD GUIDE (if folders don't upload)
+Required files (exact names, lowercase):
+  package.json
+  capacitor.config.json
+  scripts/build.js
+  scripts/gen.js
+  src/index.html
+  src/app.js
+  src/i18n.js
+  .github/workflows/android-apk.yml
+(src/svg is NOT needed: the workflow generates the 100 SVGs.)
+
+Option A - GitHub Desktop or git: add the whole unzipped folder, commit, push to main.
+Option B - website, file by file: Add file > Create new file, type the PATH in the name box
+  (typing "/" creates folders, e.g. .github/workflows/android-apk.yml), paste the file's text, Commit.
+  Do this for the 8 files above (open each in Notepad to copy).
